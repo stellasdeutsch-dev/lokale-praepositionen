@@ -1157,7 +1157,7 @@ function guideInit(){
   if(G && !reduce){
     $$('section:not(.hero) .tt').forEach(function(h){
       var targets = h;
-      if(ST){ try{ var sp = new SplitText(h, {type:'words', wordsClass:'wd'}); targets = sp.words; }catch(e){} }
+      if(ST){ try{ var sp = new SplitText(h, {type:'words', wordsClass:'wd', wordDelimiter:' '}); targets = sp.words; }catch(e){} }
       G.from(targets, {yPercent:40, duration:.8, ease:'power3.out', stagger:.04, scrollTrigger:{trigger:h, start:'top 88%', once:true}});
     });
     G.set('.rv', {y:36});
