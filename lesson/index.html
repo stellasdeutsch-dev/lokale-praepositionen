@@ -137,6 +137,7 @@ h1,h2,h3,h4{font-family:var(--f-h);font-weight:800;letter-spacing:-.02em;line-he
 @keyframes sway{50%{rotate:3deg}}
 .meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
 .meta div{padding:14px 16px;border-radius:22px}
+@media(min-width:834px){.meta{grid-template-columns:repeat(4,1fr)}}
 .meta small{display:flex;align-items:center;gap:7px;color:var(--mute);font-size:var(--fs-xs)}
 .meta b{display:block;font:800 var(--fs-lead)/1.2 var(--f-h);margin-top:4px}
 
